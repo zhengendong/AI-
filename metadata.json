@@ -1,0 +1,7 @@
+{
+  "name": "MoeGen AI - 2.0",
+  "description": "专为二次元角色二创设计的AI生图应用，具有先进的提示词增强和多图参考一致性功能。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
